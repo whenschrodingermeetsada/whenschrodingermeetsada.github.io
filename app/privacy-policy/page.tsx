@@ -5,7 +5,7 @@ import { contactEmail, contactHref } from "@/data/contact";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | When Schrödinger Meets Ada",
-  description: "How When Schrödinger Meets Ada handles contact messages, hosting data, cookies, and potential advertising services.",
+  description: "How When Schrödinger Meets Ada handles contact messages, hosting data, and privacy requests.",
 };
 
 export default function PrivacyPage() {
@@ -25,15 +25,7 @@ export default function PrivacyPage() {
       </section>
       <section>
         <h2>Cookies and analytics today</h2>
-        <p>The site currently does not add advertising cookies, analytics trackers, or tracking pixels. It does not currently load Google AdSense. Your browser and the hosting service may process technical information needed to load the pages.</p>
-      </section>
-      <section>
-        <h2>Google AdSense and advertising, if enabled</h2>
-        <p>This publication may introduce Google AdSense in the future. The following describes how that service works if it is enabled; it does not mean ads are active today.</p>
-        <p>Third-party vendors, including Google, use cookies to serve ads based on a visitor’s previous visits to this website or other websites. Google’s advertising cookies enable Google and its partners to serve ads based on visits to this site and other sites on the Internet.</p>
-        <p>Advertising services may process information such as IP addresses, browser or device information, cookie identifiers, and interactions with ads to deliver, measure, personalize, and protect advertising services. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
-        <p>You can manage personalized advertising through <a href="https://myadcenter.google.com/">Google My Ad Center</a> and opt out of participating third-party vendors’ personalized advertising through <a href="https://www.aboutads.info/choices/">YourAdChoices</a>. Browser settings also let you manage or delete cookies. Opting out of personalization does not necessarily stop all ads.</p>
-        <p>Before advertising is activated, this policy will be updated to identify the services and ad partners actually used, and any required consent controls will be made available. Where consent is required, optional advertising cookies and personalized advertising will depend on your choices.</p>
+        <p>The site currently does not add advertising cookies, analytics trackers, or tracking pixels. Your browser and the hosting service may process technical information needed to load the pages.</p>
       </section>
       <section>
         <h2>External links</h2>

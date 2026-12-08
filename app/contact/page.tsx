@@ -28,7 +28,7 @@ export default function ContactPage() {
       <section>
         <h2>Privacy requests</h2>
         <p>For questions about personal information or a request concerning a message you sent, email the same address with “Privacy request” in the subject. Include enough context to locate the conversation, without sending sensitive documents.</p>
-        <p>Read the <Link href="/privacy-policy/">Privacy Policy</Link> for details about email, hosting, cookies, and advertising.</p>
+        <p>Read the <Link href="/privacy-policy/">Privacy Policy</Link> for details about email, hosting, and cookies.</p>
       </section>
     </InfoPage>
   );
