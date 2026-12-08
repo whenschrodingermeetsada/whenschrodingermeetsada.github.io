@@ -1,33 +1,35 @@
-# GitHub and Cloudflare Pages
+# GitHub Pages
 
 This site uses Next.js static export. Keep `output: "export"` in
-`next.config.ts`. Cloudflare serves the generated `out/` directory.
+`next.config.ts`. GitHub Pages serves the generated `out/` directory at
+https://whenschrodingermeetsada.github.io/.
 
-## Cloudflare Pages settings
+## Current deployment
 
-Connect the GitHub repository through **Workers & Pages → Create application →
-Pages → Import an existing Git repository**.
+Repository: `whenschrodingermeetsada/whenschrodingermeetsada.github.io`.
+The workflow in `.github/workflows/deploy.yml` builds and deploys the site on
+pushes to `main`, or when manually started from GitHub Actions.
+In repository **Settings → Pages**, use **GitHub Actions** as the build source.
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | Next.js (Static HTML Export) |
 | Production branch | `main` |
-| Root directory | Repository root (leave blank) |
+| Install command | `npm ci` |
 | Build command | `npm run build` |
-| Build output directory | `out` |
+| Uploaded output directory | `out` |
 | Node.js | `22`, set by `.node-version` |
 
-The current site needs no application secrets, API tokens, database, Workers
-adapter, or server runtime. Allow Cloudflare's GitHub integration access to this
-repository when connecting it. Use the generated `pages.dev` address for the
-first deployment; a custom domain can be connected afterward.
+The workflow uses GitHub's deployment token and Pages permissions; no custom
+application secrets, database, or server runtime are needed. This is a user site
+served at the domain root, so the current configuration needs no repository
+subpath in `basePath`.
 
 ## Publish an article
 
 1. Add or edit a Markdown file in `content/articles/`.
 2. Run `npm ci` and `npm run build` locally.
 3. Commit and push the change to `main`.
-4. Cloudflare builds the site and publishes the updated static output.
+4. GitHub Actions builds the site and publishes the updated static output to Pages.
 
 Articles automatically appear in Latest Notes. Do not edit `app/page.tsx` for
 normal publishing. Every `.md` file in the article directory is currently
@@ -40,6 +42,19 @@ published, so keep unfinished drafts outside that directory.
 - Refresh the article URL to verify direct navigation.
 - Open a nonexistent URL and confirm the 404 page.
 - Check the site at mobile and desktop widths.
+- Open `/about/`, `/contact/`, and `/privacy-policy/` directly and verify the
+  links in the header and footer.
+
+## Contact details and advertising
+
+The public email is configured in `data/contact.ts` and reused by the Contact
+page, Privacy Policy, and story submission button. Activate the mailbox before
+publishing these contact details.
+
+The site currently loads no AdSense or analytics scripts. Before enabling ads,
+update the Privacy Policy to reflect the actual providers and configure any
+required consent controls. Adding these pages alone does not guarantee AdSense
+approval.
 
 Commit source files and `package-lock.json`. Do not commit `node_modules/`,
 `.next/`, `out/`, environment files, or local build caches.

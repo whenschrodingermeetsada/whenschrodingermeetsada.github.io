@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!article) return {};
 
   return {
+    authors: [{ name: article.author }],
     title: `${article.title} | When Schrödinger Meets Ada`,
     description: article.excerpt,
   };

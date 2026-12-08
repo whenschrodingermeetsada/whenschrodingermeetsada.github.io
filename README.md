@@ -65,7 +65,7 @@ Then write:
 ```md
 ---
 title: "How I Study DSA Without Solving Random Problems"
-author: "Dudkowska"
+author: "Regiane Nascimento"
 category: "Coding"
 date: "2026-10-25"
 dateLabel: "October 2026"
@@ -138,7 +138,9 @@ Codex should treat `AGENTS.md` as the durable source of project requirements.
 
 ## Deployment
 
-The project is configured for static export and intended to work with Cloudflare Pages.
+The site is published on GitHub Pages at https://whenschrodingermeetsada.github.io/.
+The workflow in `.github/workflows/deploy.yml` builds and deploys the static
+`out/` directory when changes are pushed to `main`. See `DEPLOYMENT.md` for details.
 
 Typical build command:
 

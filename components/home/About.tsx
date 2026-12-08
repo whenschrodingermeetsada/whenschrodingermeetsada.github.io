@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function About() {
   return (
     <section id="about" className="mx-auto max-w-7xl px-4 pb-10 md:px-8">
@@ -7,8 +9,8 @@ export default function About() {
           <h2 className="section-title mt-2">A physicist wandered into software engineering.</h2>
         </div>
         <div className="space-y-4 text-base leading-7 text-black/75">
-          <p>This space is part notebook, part experiment, and part conversation. I write about what I’m learning while navigating tech careers, code, interviews, AI, and the occasional rabbit hole.</p>
-          <p>The goal is simple: share things that are actually useful, point to good resources even when they’re not mine, and keep the conversation human.</p>
+          <p>I’m <Link href="/about/" className="font-bold underline underline-offset-4">Regiane Nascimento</Link>, a backend software engineer with several years of experience and a background in physics. I write about what I’m studying and the job-hunting process.</p>
+          <p>This site is also a project for my portfolio. I’m building it with Next.js, React, and TypeScript, and using it to practice web development as I add new posts.</p>
         </div>
       </div>
     </section>

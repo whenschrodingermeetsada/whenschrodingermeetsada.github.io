@@ -27,7 +27,7 @@ The filename becomes the URL:
 ```md
 ---
 title: "Your Article Title"
-author: "Dudkowska"
+author: "Regiane Nascimento"
 category: "Career"
 date: "2026-10-25"
 dateLabel: "October 2026"
@@ -70,7 +70,7 @@ Your new article should automatically:
 ## Frontmatter fields
 
 - `title`: article title
-- `author`: currently `Dudkowska`
+- `author`: currently `Regiane Nascimento`
 - `category`: e.g. Career, Interviews, Coding, AI
 - `date`: use `YYYY-MM-DD` so articles sort correctly
 - `dateLabel`: human-readable date shown on the article

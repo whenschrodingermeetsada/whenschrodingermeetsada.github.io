@@ -22,7 +22,7 @@ The site should feel personal, smart, funny, warm, curious, and slightly chaotic
 - Tailwind CSS
 - Static export (`output: "export"`)
 - GitHub as source control
-- Cloudflare Pages as the intended deployment target
+- GitHub Pages as the current deployment target: https://whenschrodingermeetsada.github.io/
 
 Keep the project compatible with static export unless the user explicitly approves changing the deployment architecture.
 
@@ -47,7 +47,7 @@ Example article:
 ```md
 ---
 title: "Why Job Hunting Feels Like a Full-Time Job — Especially in Tech"
-author: "Dudkowska"
+author: "Regiane Nascimento"
 category: "Career"
 date: "2026-09-09"
 dateLabel: "September 2026"
@@ -127,6 +127,11 @@ Preserve existing typography, spacing, green accent, comic borders, shadows, and
 
 ## Content voice
 
+Regiane Nascimento is an experienced backend software engineer with a background
+in physics. Do not describe her as entering software engineering for the first
+time or working toward starting a software career. Use "several years of
+experience" in evergreen biographical copy rather than a fixed year count.
+
 Articles should read like natural native English:
 
 - thoughtful
@@ -139,11 +144,18 @@ Articles should read like natural native English:
 
 Avoid generic AI-style career advice and inflated motivational language.
 
+Keep the author's English direct and conversational. Avoid stock contrasts such
+as "It's not about X; it's about Y", repeated three-part slogans, and generic
+inspirational conclusions. Never invent personal anecdotes or motivations; ask
+Regiane when a passage needs details from her experience. Prefer "job hunting"
+in conversational prose, with a hyphen when it modifies a noun (for example,
+"the job-hunting process"). Keep About changes unpublished until she approves.
+
 ## Current first article
 
 Title: **Why Job Hunting Feels Like a Full-Time Job — Especially in Tech**
 
-Author: **Dudkowska**
+Author: **Regiane Nascimento**
 
 Topic: the hidden workload of tech job searching — résumé tailoring, applications, study, different interview formats, silence/rejection, and making preparation more strategic.
 

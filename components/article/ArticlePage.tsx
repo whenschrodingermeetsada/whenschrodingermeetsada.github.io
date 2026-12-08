@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Header from "@/components/Header";
+import Footer from "@/components/home/Footer";
 import type { Article } from "@/lib/articles";
 import MarkdownArticle from "./MarkdownArticle";
 
@@ -63,6 +64,7 @@ export default function ArticlePage({ article }: { article: Article }) {
           </p>
         </section>
       </article>
+      <Footer />
     </main>
   );
 }

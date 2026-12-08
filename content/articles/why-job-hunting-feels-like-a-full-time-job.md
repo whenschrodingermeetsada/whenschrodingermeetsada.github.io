@@ -1,13 +1,13 @@
 ---
 title: "Why Job Hunting Feels Like a Full-Time Job — Especially in Tech"
 titleAccent: "— Especially in Tech"
-author: "Dudkowska"
+author: "Regiane Nascimento"
 category: "Career"
 date: "2026-09-09"
 dateLabel: "September 2026"
 excerpt: "From résumés and studies to take-home projects getting ghosted by an AI bot. If you’re currently stuck in this loop, you’re not alone. Keep reading to find out how we can navigate and survive this phase together."
 readTime: "8 min read"
-doodle: "JOB?"
+doodle: "404: JOB"
 heroImage: "/mascot-cat-duck.png"
 heroAlt: "The When Schrödinger Meets Ada cat and yellow rubber duck mascots"
 ---

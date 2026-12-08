@@ -15,17 +15,27 @@ export default function Header({ home = true }: { home?: boolean }) {
           </div>
         </Link>
 
-        <nav className="hidden gap-7 text-sm font-bold md:flex">
+        <nav aria-label="Main" className="hidden flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-bold xl:flex">
           <Link href={`${prefix}#notes`} className="hover:text-brand">Notes</Link>
           <Link href={`${prefix}#opportunities`} className="hover:text-brand">Opportunities</Link>
           <Link href={`${prefix}#sharing`} className="hover:text-brand">Sharing Tools & Hints</Link>
-          <Link href={`${prefix}#about`} className="hover:text-brand">About</Link>
+          <Link href="/about/" className="hover:text-brand">About</Link>
+          <Link href="/contact/" className="hover:text-brand">Contact</Link>
+          <Link href="/privacy-policy/" className="hover:text-brand">Privacy Policy</Link>
         </nav>
 
         <Link href={`${prefix}#notes`} className="rounded-full border-2 border-black bg-brand px-5 py-2 text-sm font-black text-white shadow-[3px_3px_0_#111] transition hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[1px_1px_0_#111]">
           Start reading
         </Link>
       </div>
+      <nav aria-label="Mobile and tablet" className="flex flex-wrap justify-center gap-x-5 gap-y-3 px-5 pb-3 text-sm font-bold xl:hidden">
+        <Link href={`${prefix}#notes`} className="hover:text-brand">Notes</Link>
+        <Link href={`${prefix}#opportunities`} className="hover:text-brand">Opportunities</Link>
+        <Link href={`${prefix}#sharing`} className="hover:text-brand">Sharing Tools & Hints</Link>
+        <Link href="/about/" className="hover:text-brand">About</Link>
+        <Link href="/contact/" className="hover:text-brand">Contact</Link>
+        <Link href="/privacy-policy/" className="hover:text-brand">Privacy Policy</Link>
+      </nav>
     </header>
   );
 }

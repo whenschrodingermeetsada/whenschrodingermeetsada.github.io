@@ -63,7 +63,7 @@ function readArticleFile(fileName: string): Article {
     slug,
     title: data.title ?? slug,
     titleAccent: data.titleAccent || undefined,
-    author: data.author ?? "Dudkowska",
+    author: data.author ?? "Regiane Nascimento",
     category: data.category ?? "Notes",
     date: data.date ?? "",
     dateLabel: data.dateLabel || undefined,
